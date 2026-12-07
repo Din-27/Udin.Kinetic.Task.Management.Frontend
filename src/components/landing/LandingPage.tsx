@@ -77,15 +77,15 @@ export function LandingPage({ onGetStarted, onLogin }: LandingPageProps) {
           {/* Logo brand */}
           <div className="flex items-center gap-2.5 sm:gap-3 shrink-0">
             <div className="relative shrink-0">
-              <div className="absolute -inset-1 rounded-xl bg-gradient-to-r from-indigo-500 to-violet-600 blur opacity-70" />
-              <div className="relative h-8 w-8 sm:h-9 sm:w-9 rounded-xl bg-foreground text-background flex items-center justify-center shadow-md">
-                <Command className="h-4 w-4 sm:h-5 sm:w-5" />
+              <div className="absolute -inset-1 rounded-xl bg-gradient-to-r from-cyan-400 to-teal-500 blur opacity-60" />
+              <div className="relative h-8 w-8 sm:h-9 sm:w-9 rounded-xl bg-card border border-cyan-500/30 flex items-center justify-center shadow-md p-1">
+                <img src="/logo.png" alt="Logo" className="h-full w-full object-contain" />
               </div>
             </div>
             <div className="flex flex-col min-w-0">
               <span className="font-extrabold text-sm sm:text-base tracking-tight font-mono text-foreground flex items-center gap-1.5">
                 Kinetic
-                <span className="text-[9px] sm:text-[10px] px-1.5 py-0.5 rounded-full bg-indigo-500/15 text-indigo-400 border border-indigo-500/30 font-sans font-medium">
+                <span className="text-[9px] sm:text-[10px] px-1.5 py-0.5 rounded-full bg-cyan-500/15 text-cyan-500 border border-cyan-500/30 font-sans font-medium">
                   v2.5
                 </span>
               </span>

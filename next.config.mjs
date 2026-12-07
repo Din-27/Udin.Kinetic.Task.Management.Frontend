@@ -1,5 +1,26 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
+  compress: true,
+  poweredByHeader: false,
+  reactStrictMode: true,
+  images: {
+    formats: ["image/avif", "image/webp"],
+  },
+  compiler: {
+    removeConsole:
+      process.env.NODE_ENV === "production"
+        ? { exclude: ["error", "warn"] }
+        : false,
+  },
+  experimental: {
+    optimizePackageImports: [
+      "lucide-react",
+      "date-fns",
+      "@xyflow/react",
+      "reactflow",
+      "@tanstack/react-query",
+    ],
+  },
   env: {
     APP_ENV:
       process.env.NEXT_PUBLIC_APP_ENV || process.env.NODE_ENV || "development",
