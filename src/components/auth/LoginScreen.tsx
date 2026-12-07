@@ -138,8 +138,8 @@ export function LoginScreen({ onLogin, availableUsers, pendingInvitation, onBack
               </button>
             </div>
           )}
-          <div className="inline-flex items-center justify-center h-10 w-10 rounded-lg bg-foreground text-background shadow-sm">
-            <Command className="h-5 w-5" />
+          <div className="inline-flex items-center justify-center h-12 w-12 rounded-xl bg-card border border-cyan-500/30 shadow-md p-1.5">
+            <img src="/logo.png" alt="Logo" className="h-full w-full object-contain" />
           </div>
           <h1 className="text-xl font-bold tracking-tight text-foreground">
             Sign in to Kinetic
@@ -152,9 +152,9 @@ export function LoginScreen({ onLogin, availableUsers, pendingInvitation, onBack
         {/* Card Container */}
         <div className="rounded-xl border border-border/80 bg-card p-6 shadow-xl space-y-4">
           {pendingInvitation && (
-            <div className="rounded-lg border border-indigo-500/30 bg-indigo-500/10 p-3.5 space-y-2 text-xs animate-fade-in">
-              <div className="flex items-center gap-2 font-semibold text-indigo-600 dark:text-indigo-400">
-                <Sparkles className="h-4 w-4 shrink-0 text-indigo-500 animate-pulse" />
+            <div className="rounded-lg border border-cyan-500/30 bg-cyan-500/10 p-3.5 space-y-2 text-xs animate-fade-in">
+              <div className="flex items-center gap-2 font-semibold text-cyan-600 dark:text-cyan-400">
+                <Sparkles className="h-4 w-4 shrink-0 text-cyan-500 animate-pulse" />
                 <span>Undangan Bergabung Workspace</span>
               </div>
               <p className="text-muted-foreground leading-relaxed text-[11px]">

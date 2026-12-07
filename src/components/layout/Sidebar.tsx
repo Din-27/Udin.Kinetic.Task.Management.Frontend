@@ -200,10 +200,9 @@ export function Sidebar({
               >
                 <div className="flex items-center gap-2.5 min-w-0">
                   <div
-                    className="h-7 w-7 rounded-md text-white flex items-center justify-center shadow-2xs tracking-tight transition-transform group-hover:scale-105 shrink-0"
-                    style={{ backgroundColor: wsColor }}
+                    className="h-7 w-7 rounded-md bg-card border border-cyan-500/30 flex items-center justify-center shadow-2xs tracking-tight transition-transform group-hover:scale-105 shrink-0 p-0.5"
                   >
-                    <Command className="h-4 w-4" />
+                    <img src="/logo.png" alt="Logo" className="h-full w-full object-contain" />
                   </div>
                   <div className="flex flex-col min-w-0">
                     <span className="text-xs font-semibold tracking-tight text-foreground truncate">
